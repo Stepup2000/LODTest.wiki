@@ -25,6 +25,10 @@ Alright now the ground rules have been set lets get to the test results.
 ### Low poly test:
 The First test (As stated in the rules performed 3 times) was to test the setup with no LOD trees and have all tree objects with the LEAST high definition model available. The purpose of this test was to see how much the setup runs in the best case scenario performace wise. (It should look the worst, but perform the best). Underneath is the data:
 
+![LowPolyFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/1d093333-4b89-4b09-9a49-3c571bbb7496)
+
+![LowPolyForest](https://github.com/Stepup2000/LODTest/assets/57670074/b6b0bdbb-5c74-4ce2-a662-7fc2adaa95f7)
+
 ### High poly test:
 The Second test (As stated in the rules performed 3 times) was to test the setup with no LOD trees yet and have all the tree objects have the most high definition model available. The purpose of this test was to see how much the setup runs in the worst case scenario frame rate wise. (It should look the best, but perform the worst). Underneath is the data:
 
