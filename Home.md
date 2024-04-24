@@ -56,7 +56,9 @@ The third test, conducted three times as specified, involved testing the setup w
 ## Side note:
 Before doing the documented tests, it's worth noting that the performance of the LOD (Level of Detail) system was initially lower than using high-definition tree models. This "problem" was because the high-definition models only marginally increased the polygon count compared to the low-definition models.
 
-## Summary: 
+## Evaluation: 
+The average FPS for different tree models showed a clear pattern: LowPoly trees hit 140 fps, HighPoly struggled at 30 fps, and LOD trees settled in the middle with 55 fps. This hints at a straightforward relationship between polygon count and performance, sticking to O(N) scaling. Despite their detail differences, each type of tree model consistently showed how visuals affect frame rates.
+
 These tests looked at how using different detail levels in Unity affects performance. Simple models without detail adjustments worked best for performance but didn't look great. Complex models without detail adjustments hurt performance because they're harder to render. Testing dynamic detail adjustment, where models change based on distance, found a good balance between looks and performance. It keeps the game running smoothly while looking good. Basically, it's about finding the right mix of detail and performance for smooth gameplay, especially in busy game worlds.
 
 Before adding a LOD (Level of Detail) system, it's important to test if it's actually helpful or if it's too much work for the performance it saves. LODs are more useful in super-realistic games than in simpler ones. So, consider if it's worth the effort to make extra models for it. 
