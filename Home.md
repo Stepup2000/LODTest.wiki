@@ -61,4 +61,7 @@ These tests looked at how using different detail levels in Unity affects perform
 
 Before adding a LOD (Level of Detail) system, it's important to test if it's actually helpful or if it's too much work for the performance it saves. LODs are more useful in super-realistic games than in simpler ones. So, consider if it's worth the effort to make extra models for it. 
 
+## Future tests
+In future tests, it'd be interesting to compare how similar the visuals are across different scenarios. One idea is to use AI to analyze screenshots taken from the same spots in various tests. This way, we can set a standard level of quality to measure performance against.
 
+Integrating AI into the analysis would help us see how changes in performance affect visual consistency efficiently. This would give us valuable insights into how optimizing performance impacts keeping visuals at a desired quality.
