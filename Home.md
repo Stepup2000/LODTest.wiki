@@ -47,6 +47,8 @@ Now that all tests are performed here is an overview of all the data together:
 
 ## Raw data:
 
+![DataPicture](https://github.com/Stepup2000/LODTest/assets/57670074/685d0cd2-2cca-40e8-86c2-12fc45d59321)
+
 ## Combined graphs:
 
-
+![AvarageFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/857fbe56-d323-4156-9a9d-473bf8d60495)
