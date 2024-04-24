@@ -37,7 +37,7 @@ The Second test (As stated in the rules performed 3 times) was to test the setup
 ![HighPolyForest](https://github.com/Stepup2000/LODTest/assets/57670074/4b62a90b-1590-4a12-ba66-0109c76a89ce)
 
 ### LOD object test:
-The Third test (As stated in the rules performed 3 times) was to test the setup with LOD trees. So the objects should ahve the highest definition models when close to the camera, and the further away the model gets, the lower resolution the model becomes. The purpose of this test was to see what the performance was with this LOD system sow e can compare it to the other tests. Later on I will even compare them visually. Underneath is the data:
+The Third test (As stated in the rules performed 3 times) was to test the setup with LOD trees. So the objects should ahve the highest definition models when close to the camera, and the further away the model gets, the lower resolution the model becomes. The purpose of this test was to see what the performance was with this LOD system sow e can compare it to the other tests. Underneath is the data:
 
 ![LODFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/419e6b5d-aa3a-44af-9424-16d52cdce59b)
 
@@ -52,3 +52,5 @@ Now that all tests are performed here is an overview of all the data together:
 ## Combined graphs:
 
 ![AvarageFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/857fbe56-d323-4156-9a9d-473bf8d60495)
+
+
