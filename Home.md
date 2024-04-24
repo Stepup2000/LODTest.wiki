@@ -4,46 +4,46 @@
 This project was made for a school subject called Advanced tooling. We had to choose a game optimization technique and I chose for LOD's (level of detail).
 For this project I chose to use the game engine Unity with the coding language c#. Now to have a proper environment to test LOD's I made a simple forest with self created tree models in Blender. I created one tree model, but created 6 versions of it, each with less and less polygons. I will record the average frame rate over a period of time and the camera object will move on a set path to ensure that the LOD system actually has to do something. 
 
-## Test rules:
-Before I started testing lets lay some ground rules to ensure consistent testing with the least amount of possible outside influences on the test.
+This project was created for an Advanced Tooling school subject, focusing on game optimization techniques. The chosen technique was Level of Detail (LOD), implemented using Unity and C#. A simple forest environment with self-made tree models was crafted in Blender. Six variations of a single tree model were created, each with decreasing polygon counts to represent different LOD levels. The project aims to evaluate LOD performance through systematic testing and keeping track of the frames per second.
 
-- Each test will have exactly 15000 trees in the exact same spot (this is achieved my spawning in all the trees randomly through code, but using a set seed will ensure in the same consolation every test. The number of 15000 is chosen to make the program heavy and the data more consistent, if the computer isn't working hard the data gets way more bumpy).
-- Each test will be 60 seconds long. 
-- Each test the camera will follow a set path.
-- Each test will be performed 3 times, to ensure the data is consistent and the test was not an edge case.
-- Each test the current fps will be written to a CSV file for the full duration, then the scripts gets shut off. This way the data is 100% pure and consistent over all the tests. 
-- Every background program will be shut off including the firewall. This way all the resources of the computer will be used for the application and will not be "stolen" away by another program.
-- Every test is performed on the same computer with the following specs. 
+## Test rules:
+To ensure consistent testing, the following rules were followed:
+
+- Each test involves 15,000 trees placed at identical locations using a fixed seed.
+- Tests last for 60 seconds.
+- Each test the camera will follow a predetermined path.
+- Every test is repeated thrice for consistency.
+- FPS data is recorded to a CSV file throughout each test.
+- Background processes are disabled to allocate maximum system resources (including the firewall).
+- All tests are conducted on a computer with the following hardware:
   - AOC 34 CU34G2XBK Gaming monitor.
   - Inno3D GeForce RTX 2060 Twin X2 Videocard.
   - 2x Kingston DDR4 HyperX FURY 1x8GB RAM module.
   - AMD Ryzen 7 3700X processor.
   
 ## Test results:
-Alright now the ground rules have been set lets get to the test results.
+Please be aware that the graphs displayed will each have their own scale to ensure clarity in tracking FPS (frames per second) development. Towards the end of this page, a combined graph with uniform scaling will be provided for comparison.
 
 ### Low poly test:
-The First test (As stated in the rules performed 3 times) was to test the setup with no LOD trees and have all tree objects with the LEAST high definition model available. The purpose of this test was to see how much the setup runs in the best case scenario performace wise. (It should look the worst, but perform the best). Underneath is the data:
+The initial test, as per the rules, was conducted three times without using detailed tree models or LOD (Level of Detail) trees. The aim was to see how well the setup could perform under the best-case scenario, even though it might not look as good. Upon inspecting the graph it shows that the FPS keeps rising. It turned out that the camera starts in a dense area with lots of trees and gradually moves to an area with fewer trees. This suggests that Unity is doing some optimization for distant objects, though not as much as the LOD system this is still something to be aware off. Below is the collected data:
 
 ![LowPolyFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/1d093333-4b89-4b09-9a49-3c571bbb7496)
 
 ![LowPolyForest](https://github.com/Stepup2000/LODTest/assets/57670074/b6b0bdbb-5c74-4ce2-a662-7fc2adaa95f7)
 
 ### High poly test:
-The Second test (As stated in the rules performed 3 times) was to test the setup with no LOD trees yet and have all the tree objects have the most high definition model available. The purpose of this test was to see how much the setup runs in the worst case scenario frame rate wise. (It should look the best, but perform the worst). Underneath is the data:
+The second test, conducted three times as specified, involved running the setup without LOD trees and using the highest definition tree models available. The purpose was to assess the worst-case scenario in terms of frame rate performance, even though it would visually appear the best. One notable observation is a significant performance drop at the beginning, which was not present in other tests. This could be attributed to the runtime creation of trees: while trees with lower polygon counts might not heavily impact this operation, creating 15,000 trees with high-poly meshes is likely impactful enough to cause a performance dip. Below is the collected data:
 
 ![HighPolyFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/04281880-7a26-4a1e-9650-8a45b8dc0c8a)
 
 ![HighPolyForest](https://github.com/Stepup2000/LODTest/assets/57670074/4b62a90b-1590-4a12-ba66-0109c76a89ce)
 
 ### LOD object test:
-The Third test (As stated in the rules performed 3 times) was to test the setup with LOD trees. So the objects should ahve the highest definition models when close to the camera, and the further away the model gets, the lower resolution the model becomes. The purpose of this test was to see what the performance was with this LOD system sow e can compare it to the other tests. Underneath is the data:
+The third test, conducted three times as specified, involved testing the setup with LOD (Level of Detail) trees. In this setup, objects have the highest definition models when close to the camera, and as they move further away, the model resolution decreases. The purpose was to evaluate the performance with this LOD system for comparison with the other tests. It's clear that this test represents a good middle ground between the previous two tests. A better summary of my findings will be provided in the next paragraph. Below is the collected data:
 
 ![LODFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/419e6b5d-aa3a-44af-9424-16d52cdce59b)
 
 ![LODForest](https://github.com/Stepup2000/LODTest/assets/57670074/55de4866-2e11-4550-9487-26ec1ba19838)
-
-Now that all tests are performed here is an overview of all the data together:
 
 ## Raw data:
 
@@ -52,5 +52,13 @@ Now that all tests are performed here is an overview of all the data together:
 ## Combined graphs:
 
 ![AvarageFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/857fbe56-d323-4156-9a9d-473bf8d60495)
+
+## Side note:
+Before doing the documented tests, it's worth noting that the performance of the LOD (Level of Detail) system was initially lower than using high-definition tree models. This "problem" was because the high-definition models only marginally increased the polygon count compared to the low-definition models.
+
+## Summary: 
+These tests looked at how using different detail levels in Unity affects performance. Simple models without detail adjustments worked best for performance but didn't look great. Complex models without detail adjustments hurt performance because they're harder to render. Testing dynamic detail adjustment, where models change based on distance, found a good balance between looks and performance. It keeps the game running smoothly while looking good. Basically, it's about finding the right mix of detail and performance for smooth gameplay, especially in busy game worlds.
+
+Before adding a LOD (Level of Detail) system, it's important to test if it's actually helpful or if it's too much work for the performance it saves. LODs are more useful in super-realistic games than in simpler ones. So, consider if it's worth the effort to make extra models for it. 
 
 
