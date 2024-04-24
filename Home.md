@@ -1,0 +1,19 @@
+Welcome to the page of LODTest!
+
+This project was made for a school subject called Advanced tooling. We had to choose a game optimization technique and I chose for LOD's (level of detail).
+For this project I chose to use the game engine Unity with the coding language c#. Now to have a proper environment to test LOD's I made a simple forest with self created tree models in Blender. I created one tree model, but created 6 versions of it, each with less and less polygons. I will record the average frame rate over a period of time and the camera object will move on a set path to ensure that the LOD system actually has to do something. 
+
+Before I started testing lets lay some ground rules to ensure consistent testing with the least amount of possible outside influences on the test.
+
+- Each test will have exactly 15000 trees in the exact same spot (this is achieved my spawning in all the trees randomly through code, but using a set seed will ensure in the same consolation every test. The number of 15000 is chosen to make the program heavy and the data more consistent, if the computer isn't working hard the data gets way more bumpy).
+- Each test will be 60 seconds long. 
+- Each test the camera will follow a set path.
+- Each test will be performed 3 times, to ensure the data is consistent and the test was not an edge case.
+- Each test the current fps will be written to a CSV file for the full duration, then the scripts gets shut off. This way the data is 100% pure and consistent over all the tests. 
+- Every background program will be shut off including the firewall. This way all the resources of the computer will be used for the application and will not be "stolen" away by another program.
+- Every test is performed on the same computer with the following specs. 
+  - AOC 34 CU34G2XBK Gaming monitor.
+  - Inno3D GeForce RTX 2060 Twin X2 Videocard.
+  - 2x Kingston DDR4 HyperX FURY 1x8GB RAM module.
+  - AMD Ryzen 7 3700X processor.
+  
