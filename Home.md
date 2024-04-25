@@ -1,10 +1,9 @@
 # Welcome to the page of LODTest!
 ## Introduction:
 
-This project was made for a school subject called Advanced tooling. We had to choose a game optimization technique and I chose for LOD's (level of detail).
-For this project I chose to use the game engine Unity with the coding language c#. Now to have a proper environment to test LOD's I made a simple forest with self created tree models in Blender. I created one tree model, but created 6 versions of it, each with less and less polygons. I will record the average frame rate over a period of time and the camera object will move on a set path to ensure that the LOD system actually has to do something. 
+This project was created for an Advanced Tooling school subject, focusing on game optimization techniques. The chosen technique was Level of Detail (LOD), implemented using Unity and C#. LOD involves dynamically adjusting the level of detail in an object based on its distance from the viewer. As objects move farther away, they are rendered with fewer polygons. This LOD technique is meant to improve FPS when a great number of models are used with high polygon counts. For this test, a simple forest environment with self-made tree models was created in Blender. Six variations of a single tree model were created, each with decreasing polygon counts to represent different LOD levels. The project aims to evaluate LOD performance through systematic testing and tracking frames per second. Research for this test has been based on the following scientific paper:
 
-This project was created for an Advanced Tooling school subject, focusing on game optimization techniques. The chosen technique was Level of Detail (LOD), implemented using Unity and C#. A simple forest environment with self-made tree models was crafted in Blender. Six variations of a single tree model were created, each with decreasing polygon counts to represent different LOD levels. The project aims to evaluate LOD performance through systematic testing and keeping track of the frames per second.
+Ghulam, M., Gouaich, A., Francillette, Y., & Michel, F. (Year). Level of Detail Based AI Adaptation for Agents in Video Games. Retrieved from https://www.researchgate.net/figure/Basic-concept-of-LoD-An-object-is-simplified-by-different-representations-through_fig3_278797634.
 
 ## Test rules:
 To ensure consistent testing, the following rules were followed:
