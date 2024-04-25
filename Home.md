@@ -66,3 +66,10 @@ Before adding a LOD (Level of Detail) system, it's important to test if it's act
 In future tests, it'd be interesting to compare how similar the visuals are across different scenarios. One idea is to use AI to analyze screenshots taken from the same spots in various tests. This way, we can set a standard level of quality to measure performance against.
 
 Integrating AI into the analysis would help us see how changes in performance affect visual consistency efficiently. This would give us valuable insights into how optimizing performance impacts keeping visuals at a desired quality.
+
+## Additional resources:
+To understand how LOD functions in Unity, these tutorials were followed to get a general idea of the workflow and methods involved. While these tutorials weren't implemented step by step, they helped understanding the underlying concepts and approaches used.
+
+- Ned Makes Games. Level of Detail in Unity Using LODGroups, Dithering, and Crossfade! [Video]. YouTube. https://www.youtube.com/watch?v=-mE4qreuqJY
+- Codecodile. LOD Setup in 2 Minutes [Video]. YouTube. https://www.youtube.com/watch?v=R4fufKdbb-k
+- Omogonix. How to Use LOD Groups in Unity [Video]. YouTube. https://www.youtube.com/watch?v=sRZJ0eu1dEQ&t=336s
