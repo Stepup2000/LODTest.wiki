@@ -36,24 +36,33 @@ Another observation you can make is that at the start of the FPS graph, there is
 
 ### High poly test:
 The second test, conducted three times as specified, involved running the setup without LOD trees and using the highest definition tree models available. The purpose was to assess the worst-case scenario in terms of frame rate performance, even though it would visually appear the best. One notable observation is a significant performance drop at the beginning, which was not present in other tests. This could be attributed to the runtime creation of trees: while trees with lower polygon counts might not heavily impact this operation, creating 15,000 trees with high-poly meshes is likely impactful enough to cause a performance dip. This is confirmed by the graphs of the vertices and polygons, where no spike is seen at the start, which you would expect if it was an issue related to vertices and polygons. Below is the collected data:
-![HighPolyFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/04281880-7a26-4a1e-9650-8a45b8dc0c8a)
 
-![HighPolyForest](https://github.com/Stepup2000/LODTest/assets/57670074/4b62a90b-1590-4a12-ba66-0109c76a89ce)
+![Graph_FPS_HighPoly](https://github.com/Stepup2000/LODTest/assets/57670074/48426ea9-c8a5-4a2b-88e9-d2febf3f590b)
+
+![Graph_Polygons_HighPoly](https://github.com/Stepup2000/LODTest/assets/57670074/5d0ce79a-f5af-4d12-a5b0-4fa23283547a)
+
+![Graph_Vertices_HighPoly](https://github.com/Stepup2000/LODTest/assets/57670074/e5e1654d-85c9-451c-a4e9-a8b06f89375d)
 
 ### LOD object test:
 The third test, conducted three times as specified, involved testing the setup with LOD (Level of Detail) trees. In this setup, objects have the highest definition models when close to the camera, and as they move further away, the model resolution decreases. The purpose was to evaluate the performance with this LOD system for comparison with the other tests. One notable observation is that at the start of the vertices and polygons graphs, there is an increase in polygon and vertex count, but the FPS seems not to change. This indicates that a significant number of vertices and polygons are needed before FPS is hindered. It's clear that this test represents a good middle ground between the previous two tests. A better summary of my findings will be provided in the next paragraph. Below is the collected data:
 
-![LODFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/419e6b5d-aa3a-44af-9424-16d52cdce59b)
+![Graph_FPS_LOD](https://github.com/Stepup2000/LODTest/assets/57670074/7a519820-c15a-4055-9bac-126b25704f8a)
 
-![LODForest](https://github.com/Stepup2000/LODTest/assets/57670074/55de4866-2e11-4550-9487-26ec1ba19838)
+![Graph_Polygons_LOD](https://github.com/Stepup2000/LODTest/assets/57670074/97b41a65-551e-49e0-b32e-bfcc739b263c)
+
+![Graph_Vertices_LOD](https://github.com/Stepup2000/LODTest/assets/57670074/bb46585b-67f5-417f-8fb0-874a1b730949)
 
 ## Raw data:
 
-![DataPicture](https://github.com/Stepup2000/LODTest/assets/57670074/685d0cd2-2cca-40e8-86c2-12fc45d59321)
+![RawData](https://github.com/Stepup2000/LODTest/assets/57670074/b599a8be-f9af-4cef-9c85-63b8231debfc)
 
 ## Combined graphs:
 
-![AvarageFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/857fbe56-d323-4156-9a9d-473bf8d60495)
+![Graph_FPS_Overview](https://github.com/Stepup2000/LODTest/assets/57670074/30819751-31b3-4990-97dc-a5f342fa6ace)
+
+![Graph_Polygons_Overview](https://github.com/Stepup2000/LODTest/assets/57670074/1bcea1e4-dbfc-4607-866a-9a7300683404)
+
+![Graph_Vertices_Overview](https://github.com/Stepup2000/LODTest/assets/57670074/a44fc8c4-8eb1-4910-8a9a-bca7606a2de5)
 
 ## Side note:
 Before doing the documented tests, it's worth noting that the performance of the LOD (Level of Detail) system was initially lower than using high-definition tree models. This "problem" was because the high-definition models only marginally increased the polygon count compared to the low-definition models.
