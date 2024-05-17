@@ -26,9 +26,13 @@ Please be aware that the graphs displayed will each have their own scale to ensu
 ### Low poly test:
 The initial test, as per the rules, was conducted three times without using detailed tree models or LOD (Level of Detail) trees. The aim was to see how well the setup could perform under the best-case scenario, even though it might not look as good. Upon inspecting the graph it shows that the FPS, vertices and polygons keep rising. It turned out that the camera starts in a dense area with lots of trees and gradually moves to an area with fewer trees. This suggests that Unity is doing some optimization for distant objects, though not as much as the LOD system this is still something to be aware off.
 Another observation you can make is that at the start of the FPS graph, there is a steep increase in FPS. You might expect a corresponding steep decrease in vertices and polygons, but this is not the case. This indicates that the FPS gain at that point is not related to the number of polygons and vertices. Below is the collected data:
-![LowPolyFPSChart](https://github.com/Stepup2000/LODTest/assets/57670074/1d093333-4b89-4b09-9a49-3c571bbb7496)
 
-![LowPolyForest](https://github.com/Stepup2000/LODTest/assets/57670074/b6b0bdbb-5c74-4ce2-a662-7fc2adaa95f7)
+![Graph_FPS_LowPoly](https://github.com/Stepup2000/LODTest/assets/57670074/394b3c94-7f32-4522-992a-590e3170c02f)
+
+![Graph_Polygons_LowPoly](https://github.com/Stepup2000/LODTest/assets/57670074/8dcc72a5-6f5b-44dc-9e40-26d27f580448)
+
+![Graph_Vertices_LowPoly](https://github.com/Stepup2000/LODTest/assets/57670074/5e727521-6493-4843-9f55-dde5e4a5ac87)
+
 
 ### High poly test:
 The second test, conducted three times as specified, involved running the setup without LOD trees and using the highest definition tree models available. The purpose was to assess the worst-case scenario in terms of frame rate performance, even though it would visually appear the best. One notable observation is a significant performance drop at the beginning, which was not present in other tests. This could be attributed to the runtime creation of trees: while trees with lower polygon counts might not heavily impact this operation, creating 15,000 trees with high-poly meshes is likely impactful enough to cause a performance dip. This is confirmed by the graphs of the vertices and polygons, where no spike is seen at the start, which you would expect if it was an issue related to vertices and polygons. Below is the collected data:
