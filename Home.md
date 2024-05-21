@@ -72,16 +72,16 @@ The third test, conducted three times as specified, involved testing the setup w
 ## Side note:
 Before doing the documented tests, it's worth noting that the performance of the LOD (Level of Detail) system was initially lower than using high-definition tree models. This "problem" was because the high-definition models only marginally increased the polygon count compared to the low-definition models.
 
+## Quality comparison: 
+To evaluate the quality of the LOD (Level of Detail) system, I used an AI model (ChatGPT 4.0) to analyse three screenshots of the first frame in each test. These screenshots represent the high poly, low poly, and LOD system versions. The analysis was based on the Structural Similarity Index (SSIM), with the high poly screenshot serving as the baseline, representing optimal graphic quality. The results showed that the low poly screenshot achieved an SSIM score of 84.62% compared to the high poly screenshot, while the LOD system screenshot achieved an impressive 98.91% similarity to the high poly screenshot.
+
+It's worth noting that the low poly score is relatively high primarily because certain elements in the scene, such as the sky and ground, remain unchanged across all versions. This results in a higher starting percentage for the low poly score. Despite this, the LOD system's performance is significantly better, with an SSIM score 14.29% higher than the low poly version, demonstrating a substantial improvement in visual quality and closeness to the high poly baseline. 
+
 ## Evaluation: 
 The average FPS for different tree models showed a clear pattern: LowPoly trees hit 140 FPS, HighPoly struggled at 30 FPS, and LOD trees settled in the middle with 55 FPS. The polygons and vertices seemed to follow this trend but in reverse (a high FPS means fewer polygons and vertices, and vice versa). This hints at a linear relationship between polygon count and performance, adhering to O(N) scaling. Despite their detail differences, each type of tree model consistently demonstrated how visuals affect frame rates.
 These tests looked at how using different detail levels in Unity affects performance and their corresponding vertices and polygons. Simple models without detail adjustments worked best for performance but didn't look great. Complex models without detail adjustments hurt performance because they're harder to render. Testing dynamic detail adjustment, where models change based on distance, found a good balance between looks and performance. It keeps the game running smoothly while looking good. Basically, it's about finding the right mix of detail and performance for smooth gameplay, especially in busy game worlds.
 
 Before adding a LOD (Level of Detail) system, it's important to test if it's actually helpful or if it's too much work for the performance it saves. LODs are more useful in super-realistic games than in simpler ones. So, consider if it's worth the effort to make extra models for it. 
-
-## Future tests
-In future tests, it'd be interesting to compare how similar the visuals are across different scenarios. One idea is to use AI to analyze screenshots taken from the same spots in various tests. This way, we can set a standard level of quality to measure performance against.
-
-Integrating AI into the analysis would help us see how changes in performance affect visual consistency efficiently. This would give us valuable insights into how optimizing performance impacts keeping visuals at a desired quality.
 
 ## Additional resources:
 To understand how LOD functions in Unity, these tutorials were followed to get a general idea of the workflow and methods involved. While these tutorials weren't implemented step by step, they helped understanding the underlying concepts and approaches used.
